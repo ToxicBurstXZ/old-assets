@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "columns": 4,
+  "negativeSpacingEnabled": false,
+  "backgroundColor": "transparent",
+  "manualCellSizeEnabled": false,
+  "manualCellWidth": 64,
+  "manualCellHeight": 64,
+  "hueShift": 0,
+  "saturationShift": 0,
+  "brightnessShift": 0,
+  "contrastShift": 0,
+  "sepiaAmount": 0,
+  "invertEnabled": false,
+  "layers": [
+    {
+      "id": "1aa8375c-bb6e-4b16-b909-efc1d4f217b0",
+      "name": "Base",
+      "visible": true,
+      "locked": false,
+      "sprites": [
+        {
+          "id": "fb798c23-02c6-46f7-883b-97473e6f62b1",
+          "width": 16,
+          "height": 23,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAXCAYAAAAC9s/ZAAACd0lEQVR4AaRUS0iUURT+zohaWT4gzayFRMoIIdEqAoUiSItoIRSUGG7ciVTSJqGooJKEltVGCgysXPQQsp09bFOjgqBY4QOtjNQpxLGpPH33Xp3facaZRZfz33PuOed+5/Hfe334z5EQoK1Xtfah6plO1Z4x1Xix4gLUPlBNa1I9cR9oDQAtr4GyW8COG6odA9FAMQDV7apmU/gPkJUOlOQCh/1AagowMAVUtQFvxj0Q38q0rnSr3ut3mttHgO8XRAZPiTypEVm4JLKrwNkanjpu5iiAc11GBZwtB+p2i7iVNwfqRXzUBiY9XQSg5aXqIttkojRXxm5e3pKzFvi9CIzPujIiAM/f04Xo+4vIE9DmTGcc/OZ4BKDvMxXM4EASgOKN9GOgZ8PkJAsQmFCdmgOy1gB7t62ePv2Rt87MwETQcQvwaowLopbmkyeh4E/nkM1eGMkC9H0xIlBe6HiieWaeVpZqS6FoAXo/UaKyJI88CTFRgFPBBthhAUJhylSSKCSmjzO0M1hUCUU8rqAyuEBjAno7qToyTQf6HvK7ZtsM8jJgssJ0CAlH/SOAVwTHSj03C2AuilG5s2Wk+F8/m23iXqv07BZgjr+GWWFs1jP8K3UNq87/AvLZvMIcA+M8LMDWLC7YwRej5KtQQycN9KkoJl9BFuBqhcj6NOADO7znJq90n1fMnXeqhc2qQ1+BTRlAa5UX3eBYACM8rgbSuOoZB463A6lN7lU62QGMsjRzzLvrjGf051te7tsuMtII1OwEMtNh/0oKrX5ensYyPi7nRfy50dHBQRfOS7QlW+TuUZEffInCl0VCF0WGTotcPxi7cWkL/gIAAP//PqtwEwAAAAZJREFUAwC+Q7gvvt54twAAAABJRU5ErkJggg==",
+          "name": "sprite_8.png"
+        },
+        {
+          "id": "8b0e2cbf-caa1-45c2-82b6-07c712b0b731",
+          "width": 18,
+          "height": 17,
+          "x": 1,
+          "y": 3,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAARCAYAAADQWvz5AAACOklEQVR4AayTS0iUURTH/2eclOxBZbmohWFUE87GiBYy1BBRlEEU1KZGIqtNSORGoja1bFEShSVIualWvei1yIVYZC8IiaZa5CMkCM0HPlHn+D/3yoiOj1n4cc4993HO7557z3cDWKAvBdTQqhqpVi2oVA1dV91Cu+eualu36lx7TgFVf1Q9/Qjo6AcSjAoIG8qfHmBfLVD1YXZYEnSrUfXaO0AYvCwTuLATOBIGNuQAYC5jJFe+B8LMsPxlKtCBWpj2zUYGUFZnA5/OipQUilzeLfI8JhI/LxLNBwIGpL76Bdjx6Z4UB7pazzEdMjOAhjOWE8fT5PZBDzxWyATp28nj76qZzMyBvrT7qAMhb+dqL0VFLka9x99e4HO7hzlQ/wgXBCjeTJuGxHjsFYu948Mmbx2ImTJfYAkv2U/P365ZSh9u3txFS3GgICdA7RzgTJqyMouOzGCU1WQPDpS9yLrA21Zv02k7BgErS5AFAj8HCuXyZKQ/+c6ZNCT+T7XlPx0ZE82jpThQ6TY4+hAvPXxD9UGTrwRm+J7FVQ/fBxKEBBhdVmR5wR8tkidSsQPI4IL9wVfqgAICI3dU995TLa5V3U+7vUq14jXphGQFgcfH2Z8Qhvreia0i386JbOKTsN0SvES7/LZu4Dcr00zbNwxYrmuXA1/LRDbm+GyMkATZwPRpTORnuT0PoGg9sI5BuSx1/ir/9n5wra50EmAxpikgmzQ9GhapOSTy5qRI/SmRFyUGTwWYr+k4AAAA//8lo6YWAAAABklEQVQDAAtyvyP3LJNUAAAAAElFTkSuQmCC",
+          "name": "sprite_12.png"
+        },
+        {
+          "id": "22361be6-2296-4b91-b62a-179a7db90969",
+          "width": 20,
+          "height": 15,
+          "x": 0,
+          "y": 4,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAPCAYAAADkmO9VAAACOUlEQVR4AayTS0iUURTHf8ceapFDESEZJkGCwoQYNFoYRFlEBtVKjAhy02sqXQSFZjgWFViZlkWb3ESLkCgXPWzRwkaFsUjMkAi0fJTRMFbMJNLpft+HIxMDTeDlnvs43z2/+z/fvTeJWS5xgQPjqj3DqgFj/7tfDPCVASz1qWbXQ34jrG2CzAuqLQHVRMExwPJW+PoTFqeCOx1S5sBQCPbfhzVXVZv9/wZHgdc6TJojDixYI9J7QiRSJ3JzF6TNgzejcOgBuM6qFlxX9RiraFPtHdMY9VHg7W4nKd9Wp59uD3pEJmpF6ozftQBCv6DzE3R9hCsdRnkDPBmYgUaBfV9AgKOFYnVmFFurNouEjPKGEri8HVr3Qs4ysOTtaIH29w7UBn74pvZshSsWEm92fINI5UaRPW6R/gqRopUw9RtudTmrbeCqJSJJRtcPk47jTrw94gExMiNT2MUGWqO0ZAhGoOSOLdZyJWRWjOExMuEsjwK967F3ansHi2pUfc8TA/d9xi7hvxXWFos8PQCFmfB9EqqfQeoZVe9D1c5B1dejqt1DqoNBZ6NLL1Rz6lWb/IZnfldRlulNjSo0Y4qzRfyHRR7tg1xzgmEDbnwJBc2QZ67HuhuQdRFSqlRPPob+cZg/F0rd5lB2O7cjBmhBLduZK/K2UqS9HMryzBPMgPzlkL4Qkg3ACs1Ig9ObYPKcyL0yy2NFQlyg8wm2rBa5WyoS8Ir0HBMZqxb79YR9IsOnRM5vmwFNx/wBAAD//zu3KukAAAAGSURBVAMAmrbLHwBK63wAAAAASUVORK5CYII=",
+          "name": "sprite_14.png"
+        }
+      ]
+    }
+  ]
+}
